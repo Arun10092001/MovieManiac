@@ -11,7 +11,7 @@ const Navbar = () => {
 
     <div className='navbar_links'>
         <a href='#popular'>
-          Popular {" "}
+          Popular
           <img src={Fire} 
           alt='fire emoji'
         className='navbar_emoji' /></a>
@@ -24,7 +24,7 @@ const Navbar = () => {
 
         <a href='#upcoming'>
           Upcoming {" "}
-          <img src={Fire}
+          <img src={Party}
            alt='party emoji'
         className='navbar_emoji' /></a>
     </div>
